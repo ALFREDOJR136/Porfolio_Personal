@@ -242,6 +242,12 @@ function updateContent() {
         }
     });
     
+    // Actualizar el enlace del currículum según el idioma
+    const cvButton = document.querySelector('[data-translate="hero_btn_cv"]');
+    if (cvButton) {
+        cvButton.href = texts.hero_cv_href;
+    }
+
     // Reiniciar la animación del hero subtitle si existe
     const heroSubtitle = document.querySelector('.hero-subtitle');
     if (heroSubtitle && texts['hero_subtitle']) {

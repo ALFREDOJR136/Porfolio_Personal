@@ -996,13 +996,7 @@ section {
 
 .proyectos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
-}
-
-.proyectos-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
     gap: 2rem;
 }
 
@@ -1017,6 +1011,24 @@ section {
     display: flex;
     flex-direction: column;
     height: 100%;
+}
+
+/* Compartir las alturas de las secciones entre tarjetas de la misma fila. */
+@supports (grid-template-rows: subgrid) {
+    .proyecto-card {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-row: span 6;
+        row-gap: 0;
+        height: auto;
+    }
+
+    .proyecto-card .proyecto-info {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-row: span 2;
+        row-gap: 0;
+    }
 }
 
 .proyecto-card:hover {
@@ -1102,6 +1114,8 @@ section {
 .proyecto-footer {
     display: flex;
     flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: flex-start;
     gap: 0.5rem;
     padding-top: 1.5rem;
     border-top: 1px solid #f1f3f5;

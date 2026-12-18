@@ -12,10 +12,11 @@ const translations = {
         hero_subtitle: "Estudiante de Ingeniería de Sistemas de Información | Ingeniería Informática",
         hero_btn_contact: "Contáctame",
         hero_btn_cv: "Currículum",
+        hero_cv_href: "documents/cv-alfredo-martinez-escoval.pdf",
         
         // Página de Inicio - Sobre Mí
         section_sobre_mi: "Sobre Mí",
-        sobre_mi_p1: "Soy un estudiante de 23 años, actualmente cursando el cuarto año del grado de Ingeniería en Sistemas de Información. Me considero una persona con una actitud positiva y curiosa, con ganas de seguir aprendiendo y mejorar tanto mis habilidades técnicas como mi capacidad para gestionar proyectos.",
+        sobre_mi_p1: "Soy estudiante de cuarto año del grado de Ingeniería en Sistemas de Información. Me considero una persona con una actitud positiva y curiosa, con ganas de seguir aprendiendo y mejorar tanto mis habilidades técnicas como mi capacidad para gestionar proyectos.",
         sobre_mi_p2: "Tengo conocimientos en programación, bases de datos y redes, adquiridos a través de proyectos académicos y trabajos colaborativos en grupo. Busco oportunidades para aplicar mis conocimientos en el mundo real, contribuir a soluciones innovadoras y continuar desarrollándome profesionalmente.",
         
         // Página de Inicio - Habilidades
@@ -130,12 +131,16 @@ const translations = {
         badge_personal: "Personal",
         ver_proyecto: "Ver proyecto",
         
+        // Proyecto OtroSet - TFG
+        proyecto_otroset_title: "OtroSet · Trabajo de Fin de Grado",
+        proyecto_otroset_desc: "Diseño y desarrollo de una plataforma destinada a la gestión de pistas de pádel en comunidades residenciales. El proyecto combina una aplicación móvil para los residentes, desde la que podrán consultar la disponibilidad de las pistas, gestionar sus reservas y organizar partidos, con un panel web para administradores y personal de conserjería. Su objetivo es centralizar la gestión de las instalaciones y automatizar los procesos de reserva mejorando tanto la organización como la experiencia de los usuarios.",
+
         // Proyecto 1 - SABOREA
         proyecto1_title: "SABOREA · Recetario online de comida",
         proyecto1_desc: "Es un recetario online que ofrece un sistema de recetas organizado y visual, acompañado de una sección de comunidad donde los usuarios pueden compartir, comentar e interactuar con las recetas de otros. La web también permite a los usuarios crear y gestionar su propia cuenta dentro de la plataforma. El proyecto combina desarrollo web, diseño centrado en el usuario y funcionalidades sociales para crear una experiencia completa y participativa.",
         
-        // Proyecto 2 - Royale Coffee
-        proyecto2_title: "Royale Coffee · Página web de una cafetería",
+        // Proyecto 2 - Royal Coffee
+        proyecto2_title: "Royal Coffee · Página web de una cafetería",
         proyecto2_desc: "Desarrollo de una página web para una cafetería de especialidad, orientada a destacar productos, promociones y la experiencia del cliente online. Incluye un diseño responsive y navegación intuitiva para facilitar el descubrimiento del menú, la compra o reserva de servicios. El proyecto pone énfasis en la presentación visual y usabilidad para reflejar la identidad de marca de la cafetería.",
         
         // Proyecto 3 - Tarjetas Virtuales
@@ -175,10 +180,11 @@ const translations = {
         hero_subtitle: "Information Systems Engineering Student | Computer Engineering",
         hero_btn_contact: "Contact Me",
         hero_btn_cv: "CV",
+        hero_cv_href: "documents/cv-alfredo-martinez-escoval-ingles.pdf",
         
         // Home Page - About Me
         section_sobre_mi: "About Me",
-        sobre_mi_p1: "I am a 23-year-old student, currently in the fourth year of my degree in Information Systems Engineering. I consider myself a person with a positive and curious attitude, eager to continue learning and improving both my technical skills and my ability to manage projects.",
+        sobre_mi_p1: "I am a fourth-year student pursuing a degree in Information Systems Engineering. I consider myself a person with a positive and curious attitude, eager to continue learning and improving both my technical skills and my ability to manage projects.",
         sobre_mi_p2: "I have knowledge in programming, databases and networks, acquired through academic projects and collaborative group work. I am looking for opportunities to apply my knowledge in the real world, contribute to innovative solutions and continue developing professionally.",
         
         // Home Page - Skills
@@ -293,12 +299,16 @@ const translations = {
         badge_personal: "Personal",
         ver_proyecto: "View project",
         
+        // OtroSet - Final-year project
+        proyecto_otroset_title: "OtroSet · Final-year project",
+        proyecto_otroset_desc: "Design and development of a platform for managing padel courts in residential communities. The project combines a mobile app for residents, where they can check court availability, manage their bookings and organize matches, with a web dashboard for administrators and concierge staff. Its aim is to centralize facility management and automate the booking process, improving both organization and the user experience.",
+
         // Project 1 - SABOREA
         proyecto1_title: "SABOREA · Online recipe book",
         proyecto1_desc: "It is an online recipe book that offers an organized and visual recipe system, accompanied by a community section where users can share, comment and interact with other people's recipes. The website also allows users to create and manage their own account within the platform. The project combines web development, user-centered design and social functionalities to create a complete and participatory experience.",
         
-        // Project 2 - Royale Coffee
-        proyecto2_title: "Royale Coffee · Coffee shop website",
+        // Project 2 - Royal Coffee
+        proyecto2_title: "Royal Coffee · Coffee shop website",
         proyecto2_desc: "Development of a website for a specialty coffee shop, aimed at highlighting products, promotions and the online customer experience. It includes a responsive design and intuitive navigation to facilitate menu discovery, purchase or service booking. The project emphasizes visual presentation and usability to reflect the coffee shop's brand identity.",
         
         // Project 3 - Virtual Cards
